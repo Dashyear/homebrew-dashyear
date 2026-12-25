@@ -1,0 +1,21 @@
+Casks/dashyear.rb
+  s_d334f5c210f6a0::t_238c838c12fb40 1-29
+README.md
+  s_d334f5c210f6a0::t_72b1083997dbd3 1-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6f6df846a3368001c2847d5fd92a47ebd99ffd41",
+  "prompts": {},
+  "sessions": {
+    "s_d334f5c210f6a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29e24-115f-7341-be83-2be78673f501",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Manuel <m@manuelgruber.com>"
+    }
+  }
+}
