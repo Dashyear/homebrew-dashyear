@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "dashyear" do
-  version "1.4.0"
-  sha256 "4ac9f938d8d42e36a201f70b3c1e7b09e67570e24185fb7f2c08ff469cb610fc"
+  version "1.5.0"
+  sha256 "1ce1ddf436ce3ed7600c22798b0d1ecc30fbe60a76aeae72f452d5d34c450de1"
 
   url "https://github.com/Dashyear/Dashyear-Releases/releases/download/#{version}/Dashyear_#{version}_universal.dmg"
   name "Dashyear"
@@ -19,11 +19,11 @@ cask "dashyear" do
   app "Dashyear.app"
 
   zap trash: [
-    "~/Library/Application Support/ai.powerbeat.dashyear",
-    "~/Library/Caches/ai.powerbeat.dashyear",
-    "~/Library/HTTPStorages/ai.powerbeat.dashyear",
-    "~/Library/Preferences/ai.powerbeat.dashyear.plist",
-    "~/Library/Saved Application State/ai.powerbeat.dashyear.savedState",
-    "~/Library/WebKit/ai.powerbeat.dashyear",
+    "~/Library/Application Support/com.zaai.dashyear",
+    "~/Library/Caches/com.zaai.dashyear",
+    "~/Library/HTTPStorages/com.zaai.dashyear",
+    "~/Library/Preferences/com.zaai.dashyear.plist",
+    "~/Library/Saved Application State/com.zaai.dashyear.savedState",
+    "~/Library/WebKit/com.zaai.dashyear",
   ]
 end
