@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "dashyear" do
-  version "1.6.0"
-  sha256 "0067160c9aace70e423cf4f730a17ff9edbc7ff6b4e9aba544e5c228d347f9c0"
+  version "2.0.0"
+  sha256 "173206c7a1f9abc32c4a0ae73317d0a1835907d54196df2c46dac336f38f0bc0"
 
   url "https://github.com/Dashyear/Dashyear-Releases/releases/download/#{version}/Dashyear_#{version}_universal.dmg"
   name "Dashyear"
